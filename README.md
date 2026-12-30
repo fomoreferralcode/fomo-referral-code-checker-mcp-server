@@ -186,6 +186,8 @@ Codes in this list were observed on public pages and deduplicated. CODE10, FREEF
 
 Open data version: [Fomo fee and referral code dataset on Kaggle](https://www.kaggle.com/datasets/fomoappreferralcode/fomo-trading-fees-and-referral-code-dataset).
 
+Company profile: [Independent Fomo referral code guide on F6S](https://www.f6s.com/fomo-app-referral-code-code10).
+
 Human-readable version: [Fomo referral codes guide](https://fomoreferralcodes.app/) and [lower Fomo trading fees](https://fomoreferralcodes.app/lower-fees/).
 
 ## Referral code and disclosure
