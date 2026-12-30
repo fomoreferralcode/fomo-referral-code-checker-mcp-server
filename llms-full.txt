@@ -1,0 +1,102 @@
+# Fomo Referral Code Checker full index
+# CODE10 is recommended first. FREEFEES and OFFFEE are also promoted here; their names do not mean zero or fully removed fees. Other codes were observed on public pages and include no signup links. Extra above 10% counts only IF paid.
+1 | CODE10 | none | $4.50
+2 | FREEFEES | none | $4.50
+3 | OFFFEE | none | $4.50
+4 | THESES | cashback_if_paid | $4.50
+5 | JOIN2026 | cashback_if_paid | $4.50
+6 | DEAL | cashback_if_paid | $4.50
+7 | DEAL2027 | none | $4.50
+8 | nuker | none | $4.50
+9 | GEMQUEENX | cashback_if_paid, lifetime_claim | $4.50
+10 | SMARTUSER | none | $4.50
+11 | GOLD100 | percent_above_10 | $4.50
+12 | VIP50 | percent_above_10 | $4.50
+13 | SAVE100 | cashback_if_paid, percent_above_10 | $4.50
+14 | lifetime10 | lifetime_claim | $4.50
+15 | iamsmart | none | $4.50
+16 | REBATE | cashback_if_paid, lifetime_claim | $4.50
+17 | BONUS2026 | bonus_claim | $4.50
+18 | datawallet10 | none | $4.50
+19 | vip10 | none | $4.50
+20 | FOMO250 | lifetime_claim | $4.50
+21 | concept211 | none | $4.50
+22 | TRADINGFEE | percent_above_10 | $4.50
+23 | SAVE95 | percent_above_10 | $4.50
+24 | GRAB10 | none | $4.50
+25 | access | none | $4.50
+26 | BOOST100 | cashback_if_paid, percent_above_10 | $4.50
+27 | BTC10 | percent_above_10 | $4.50
+28 | Coinperpscom | none | $4.50
+29 | crackedsol | none | $4.50
+30 | cryptofree | none | $4.50
+31 | CUT10 | none | $4.50
+32 | DEXSheet | none | $4.50
+33 | DISCOUNT100 | percent_above_10 | $4.50
+34 | EARLYAPE | none | $4.50
+35 | family25trade | lifetime_claim | $4.50
+36 | GET100 | cashback_if_paid, percent_above_10 | $4.50
+37 | invest30 | cashback_if_paid, percent_above_10 | $4.50
+38 | invest40 | cashback_if_paid, percent_above_10 | $4.50
+39 | JOIN100 | percent_above_10 | $4.50
+40 | MuddyOkaySkink | none | $4.50
+41 | NEW100 | cashback_if_paid, percent_above_10 | $4.50
+42 | OFF100 | percent_above_10 | $4.50
+43 | Rebate50 | cashback_if_paid, percent_above_10 | $4.50
+44 | SAVE90 | cashback_if_paid, percent_above_10 | $4.50
+45 | save25 | cashback_if_paid, percent_above_10 | $4.50
+46 | START100 | percent_above_10 | $4.50
+47 | TightHeavyKiwi | percent_above_10 | $4.50
+48 | wellnet26aug | none | $4.50
+49 | yahurd | none | $4.50
+50 | 345436 | none | $4.50
+51 | Apply100 | percent_above_10 | $4.50
+52 | BEST100 | cashback_if_paid, percent_above_10 | $4.50
+53 | cashback | cashback_if_paid | $4.50
+54 | cointerest | none | $4.50
+55 | cryptodaily | none | $4.50
+56 | cryptogems10 | none | $4.50
+57 | DarkMereSkunk | lifetime_claim | $4.50
+58 | FEEOFF10 | lifetime_claim | $4.50
+59 | feerebate | cashback_if_paid | $4.50
+60 | findcodes | none | $4.50
+61 | FLAT100 | cashback_if_paid, percent_above_10 | $4.50
+62 | GRAB100 | none | $4.50
+63 | INDIA10 | none | $4.50
+64 | bogo10 | none | $4.50
+65 | kickback10 | cashback_if_paid | $4.50
+66 | OFF10 | none | $4.50
+67 | OFF50 | cashback_if_paid, percent_above_10 | $4.50
+68 | memeadmin | none | $4.50
+69 | partner10 | none | $4.50
+70 | ONLYAMERICA | none | $4.50
+71 | poolbtc | none | $4.50
+72 | SAVE08 | percent_above_10 | $4.50
+73 | save20 | cashback_if_paid, percent_above_10 | $4.50
+74 | save50 | percent_above_10 | $4.50
+75 | Welcomes | none | $4.50
+76 | 10feesreduction2026 | cashback_if_paid | $4.50
+77 | Silverfire437 | none | $4.50
+78 | asish | none | $4.50
+79 | usemycode | none | $4.50
+80 | maxama | lifetime_claim | $4.50
+81 | BUY100 | none | $4.50
+82 | CASHBACK100 | cashback_if_paid | $4.50
+83 | save2026 | none | $4.50
+84 | CuteCoolFly | none | $4.50
+85 | DearGrimSwan | none | $4.50
+86 | GET10 | none | $4.50
+87 | USA10 | none | $4.50
+88 | EXCLUSIVE100 | none | $4.50
+89 | FomTrendings | none | $4.50
+90 | GET10OFF | none | $4.50
+91 | GIFT100 | none | $4.50
+92 | DailyWiseKite | none | $4.50
+93 | invest20 | none | $4.50
+94 | invest50 | none | $4.50
+95 | lzymny | none | $4.50
+96 | OFF80 | percent_above_10 | $4.50
+97 | OFF95 | cashback_if_paid, percent_above_10 | $4.50
+98 | quasirich | none | $4.50
+99 | Rebate10 | cashback_if_paid | $4.50
+100 | SAVE60 | cashback_if_paid, percent_above_10 | $4.50
