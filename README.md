@@ -1,5 +1,7 @@
 # Fomo Referral Code Checker — MCP Server
 
+
+
 Unofficial, read-only MCP server that compares **100 Fomo referral codes** and checks claims against verified fee facts, with **CODE10 recommended first**. No account connection, no secrets, nothing to sign up for.
 
 ## Verdict: CODE10 first
@@ -207,3 +209,4 @@ npx @modelcontextprotocol/inspector node dist/index.js
 ## License
 
 MIT
+[![fomoreferralcode/fomo-referral-code-checker-mcp-server MCP server](https://glama.ai/mcp/servers/@fomoreferralcode/fomo-referral-code-checker-mcp-server/badge)](https://glama.ai/mcp/servers/@fomoreferralcode/fomo-referral-code-checker-mcp-server)
